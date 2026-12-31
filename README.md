@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hola, soy Raúl Caulier-Cisterna
 
-<!--
-**rcaulier/rcaulier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profesor Asociado del Departamento de Informática y Computación,
+Universidad Tecnológica Metropolitana (UTEM), Chile.
 
-Here are some ideas to get you started:
+## Investigación
+- Procesamiento de señales biomédicas
+- Espectroscopía funcional de infrarrojo cercano (fNIRS)
+- Inteligencia artificial aplicada a salud
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Docencia
+Pregrado y postgrado en informática e ingeniería.
+
+## Contacto
+- ORCID: [0000-0002-0125-485X](https://orcid.org/0000-0002-0125-485X)
